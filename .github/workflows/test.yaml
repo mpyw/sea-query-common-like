@@ -119,4 +119,4 @@ jobs:
       - name: Check clippy
         run: cargo clippy --all-features -- -D warnings
       - name: Check sort
-        run: cargo sort -w -c
+        run: cargo sort -c
